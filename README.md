@@ -1,0 +1,2 @@
+# RickAndMortyAPI
+Rest API basics 
